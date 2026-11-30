@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – mandag 30. november</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Why Uk-eu Trade Talks Could Strip Pain Relief From Hurting P</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Why Uk-eu Trade Talks Could Strip Pain Relief From Hurting P</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-30.mp3" length="6046976" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 10:42:19 +0200</pubDate>
+      <itunes:duration>6:18</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – søndag 29. november</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Promillekjøring, festbråk og savnet hund; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets; UK Pet Pain Meds Shortage; Families must register bees and alpacas under Burnham’s EU deal</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Promillekjøring, festbråk og savnet hund; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets; UK Pet Pain Meds Shortage; Families must register bees and alpacas under Burnham’s EU deal</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-01.mp3</guid>
       <pubDate>Sun, 01 Nov 2026 08:24:54 +0200</pubDate>
       <itunes:duration>6:08</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – lørdag 31. oktober</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Kvinne tiltalt for overgrep mot hund: Hevder det var selvforsvar; Nina var lei av å reise langt – nå satser hun hjemme; Har du alt på plass hvis det skulle skje en krise? Det har ordføreren; Hundeeierne på Fåset tapte i retten – må flytte</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Kvinne tiltalt for overgrep mot hund: Hevder det var selvforsvar; Nina var lei av å reise langt – nå satser hun hjemme; Har du alt på plass hvis det skulle skje en krise? Det har ordføreren; Hundeeierne på Fåset tapte i retten – må flytte</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-10-31.mp3" length="4816257" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-10-31.mp3</guid>
-      <pubDate>Sat, 31 Oct 2026 07:55:57 +0200</pubDate>
-      <itunes:duration>5:01</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
