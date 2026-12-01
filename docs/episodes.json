@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-01",
+    "file": "dyrenytt-2026-12-01.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3",
+    "title": "Dyrenytt – tirsdag 1. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined",
+    "duration": 295,
+    "size": 4729088,
+    "pubdate": "Tue, 01 Dec 2026 18:16:13 +0200"
+  },
+  {
     "date": "2026-11-30",
     "file": "dyrenytt-2026-11-30.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-30.mp3",
@@ -288,15 +298,5 @@
     "duration": 363,
     "size": 5811200,
     "pubdate": "Mon, 02 Nov 2026 08:25:21 +0200"
-  },
-  {
-    "date": "2026-11-01",
-    "file": "dyrenytt-2026-11-01.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-01.mp3",
-    "title": "Dyrenytt – søndag 1. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Eigenberedskap - sjekkliste; Dei ofra alt og opplevde ni år med psykisk nedsabling. Så rann millionane inn; Kattedrapene: Mysteriet som ryster Bærum og Oslo vest; Hundeeiere ber kommunen sikre plass til trening",
-    "duration": 368,
-    "size": 5894145,
-    "pubdate": "Sun, 01 Nov 2026 08:24:54 +0200"
   }
 ]

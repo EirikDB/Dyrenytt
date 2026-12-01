@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – tirsdag 1. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3" length="4729088" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 18:16:13 +0200</pubDate>
+      <itunes:duration>4:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – mandag 30. november</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Why Uk-eu Trade Talks Could Strip Pain Relief From Hurting P</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Why Uk-eu Trade Talks Could Strip Pain Relief From Hurting P</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-02.mp3</guid>
       <pubDate>Mon, 02 Nov 2026 08:25:21 +0200</pubDate>
       <itunes:duration>6:03</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – søndag 1. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Eigenberedskap - sjekkliste; Dei ofra alt og opplevde ni år med psykisk nedsabling. Så rann millionane inn; Kattedrapene: Mysteriet som ryster Bærum og Oslo vest; Hundeeiere ber kommunen sikre plass til trening</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Eigenberedskap - sjekkliste; Dei ofra alt og opplevde ni år med psykisk nedsabling. Så rann millionane inn; Kattedrapene: Mysteriet som ryster Bærum og Oslo vest; Hundeeiere ber kommunen sikre plass til trening</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-01.mp3" length="5894145" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-01.mp3</guid>
-      <pubDate>Sun, 01 Nov 2026 08:24:54 +0200</pubDate>
-      <itunes:duration>6:08</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
