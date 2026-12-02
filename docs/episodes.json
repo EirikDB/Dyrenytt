@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-02",
+    "file": "dyrenytt-2026-12-02.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-02.mp3",
+    "title": "Dyrenytt – onsdag 2. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Muir calls for views on recommendations for significant dog breeding reform; Nottingham Council Investigates Kitty Cafe Over Cat Welfare; Proposed UK PET, rPET safeguard measures await government approval",
+    "duration": 348,
+    "size": 5569279,
+    "pubdate": "Wed, 02 Dec 2026 23:43:29 +0200"
+  },
+  {
     "date": "2026-12-01",
     "file": "dyrenytt-2026-12-01.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3",
@@ -288,15 +298,5 @@
     "duration": 302,
     "size": 4825857,
     "pubdate": "Tue, 03 Nov 2026 08:58:54 +0200"
-  },
-  {
-    "date": "2026-11-02",
-    "file": "dyrenytt-2026-11-02.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-02.mp3",
-    "title": "Dyrenytt – mandag 2. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Skal drive videre en av landets mest populære turisthytter; Politiet hentet «Ville» – nå er hunden død: Eierne mener det var feil hund; Sæter-show senket Tromsø: – Så renner det inn; Sander Hindenes og Træet's Don vant Norgesserien 2026!",
-    "duration": 363,
-    "size": 5811200,
-    "pubdate": "Mon, 02 Nov 2026 08:25:21 +0200"
   }
 ]

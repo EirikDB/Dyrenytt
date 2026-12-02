@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – onsdag 2. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Muir calls for views on recommendations for significant dog breeding reform; Nottingham Council Investigates Kitty Cafe Over Cat Welfare; Proposed UK PET, rPET safeguard measures await government approval</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Muir calls for views on recommendations for significant dog breeding reform; Nottingham Council Investigates Kitty Cafe Over Cat Welfare; Proposed UK PET, rPET safeguard measures await government approval</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-02.mp3" length="5569279" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 23:43:29 +0200</pubDate>
+      <itunes:duration>5:48</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – tirsdag 1. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-03.mp3</guid>
       <pubDate>Tue, 03 Nov 2026 08:58:54 +0200</pubDate>
       <itunes:duration>5:02</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – mandag 2. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Skal drive videre en av landets mest populære turisthytter; Politiet hentet «Ville» – nå er hunden død: Eierne mener det var feil hund; Sæter-show senket Tromsø: – Så renner det inn; Sander Hindenes og Træet's Don vant Norgesserien 2026!</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Skal drive videre en av landets mest populære turisthytter; Politiet hentet «Ville» – nå er hunden død: Eierne mener det var feil hund; Sæter-show senket Tromsø: – Så renner det inn; Sander Hindenes og Træet's Don vant Norgesserien 2026!</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-02.mp3" length="5811200" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-02.mp3</guid>
-      <pubDate>Mon, 02 Nov 2026 08:25:21 +0200</pubDate>
-      <itunes:duration>6:03</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
