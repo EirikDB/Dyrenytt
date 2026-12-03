@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – torsdag 3. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: </description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: </itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-03.mp3" length="2287232" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-03.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 03:05:25 +0200</pubDate>
+      <itunes:duration>2:23</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – onsdag 2. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Muir calls for views on recommendations for significant dog breeding reform; Nottingham Council Investigates Kitty Cafe Over Cat Welfare; Proposed UK PET, rPET safeguard measures await government approval</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Muir calls for views on recommendations for significant dog breeding reform; Nottingham Council Investigates Kitty Cafe Over Cat Welfare; Proposed UK PET, rPET safeguard measures await government approval</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-04.mp3</guid>
       <pubDate>Wed, 04 Nov 2026 08:41:26 +0200</pubDate>
       <itunes:duration>5:58</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – tirsdag 3. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: I bokhylla: Ola (11) elskar fakta – Gjendine (11) vil inn i fantasiverda; Rødt vil gi uføre og minstepensjonister 15.000 kroner mer å rutte med; Øker dusør etter funn av ny død katt; NY DREAME-GRUPPE I NORDEN</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: I bokhylla: Ola (11) elskar fakta – Gjendine (11) vil inn i fantasiverda; Rødt vil gi uføre og minstepensjonister 15.000 kroner mer å rutte med; Øker dusør etter funn av ny død katt; NY DREAME-GRUPPE I NORDEN</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-03.mp3" length="4825857" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-03.mp3</guid>
-      <pubDate>Tue, 03 Nov 2026 08:58:54 +0200</pubDate>
-      <itunes:duration>5:02</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-03",
+    "file": "dyrenytt-2026-12-03.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-03.mp3",
+    "title": "Dyrenytt – torsdag 3. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: ",
+    "duration": 143,
+    "size": 2287232,
+    "pubdate": "Thu, 03 Dec 2026 03:05:25 +0200"
+  },
+  {
     "date": "2026-12-02",
     "file": "dyrenytt-2026-12-02.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-02.mp3",
@@ -288,15 +298,5 @@
     "duration": 358,
     "size": 5736704,
     "pubdate": "Wed, 04 Nov 2026 08:41:26 +0200"
-  },
-  {
-    "date": "2026-11-03",
-    "file": "dyrenytt-2026-11-03.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-03.mp3",
-    "title": "Dyrenytt – tirsdag 3. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: I bokhylla: Ola (11) elskar fakta – Gjendine (11) vil inn i fantasiverda; Rødt vil gi uføre og minstepensjonister 15.000 kroner mer å rutte med; Øker dusør etter funn av ny død katt; NY DREAME-GRUPPE I NORDEN",
-    "duration": 302,
-    "size": 4825857,
-    "pubdate": "Tue, 03 Nov 2026 08:58:54 +0200"
   }
 ]
