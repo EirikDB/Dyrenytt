@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – fredag 4. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Fluffy reiste ti mil og over to fjorder: – Har savnet henne så mye; Palm Beach County targets backyard breeders with massive fines | Exclusive</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Fluffy reiste ti mil og over to fjorder: – Har savnet henne så mye; Palm Beach County targets backyard breeders with massive fines | Exclusive</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-04.mp3" length="4640308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 03:13:40 +0200</pubDate>
+      <itunes:duration>4:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – torsdag 3. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: </description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: </itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-05.mp3</guid>
       <pubDate>Thu, 05 Nov 2026 08:59:52 +0200</pubDate>
       <itunes:duration>6:38</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – onsdag 4. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Jakthund ble påkjørt; Kristian (12) elskar gardslivet og brenn for dyra; Vinterferie med hund – på tur i Europas snødekte fjell; Hvorfor lever små hunder lenger enn store?</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Jakthund ble påkjørt; Kristian (12) elskar gardslivet og brenn for dyra; Vinterferie med hund – på tur i Europas snødekte fjell; Hvorfor lever små hunder lenger enn store?</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-04.mp3" length="5736704" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-04.mp3</guid>
-      <pubDate>Wed, 04 Nov 2026 08:41:26 +0200</pubDate>
-      <itunes:duration>5:58</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

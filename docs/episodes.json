@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-04",
+    "file": "dyrenytt-2026-12-04.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-04.mp3",
+    "title": "Dyrenytt – fredag 4. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Fluffy reiste ti mil og over to fjorder: – Har savnet henne så mye; Palm Beach County targets backyard breeders with massive fines | Exclusive",
+    "duration": 290,
+    "size": 4640308,
+    "pubdate": "Fri, 04 Dec 2026 03:13:40 +0200"
+  },
+  {
     "date": "2026-12-03",
     "file": "dyrenytt-2026-12-03.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-03.mp3",
@@ -288,15 +298,5 @@
     "duration": 398,
     "size": 6376064,
     "pubdate": "Thu, 05 Nov 2026 08:59:52 +0200"
-  },
-  {
-    "date": "2026-11-04",
-    "file": "dyrenytt-2026-11-04.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-04.mp3",
-    "title": "Dyrenytt – onsdag 4. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Jakthund ble påkjørt; Kristian (12) elskar gardslivet og brenn for dyra; Vinterferie med hund – på tur i Europas snødekte fjell; Hvorfor lever små hunder lenger enn store?",
-    "duration": 358,
-    "size": 5736704,
-    "pubdate": "Wed, 04 Nov 2026 08:41:26 +0200"
   }
 ]
