@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-05",
+    "file": "dyrenytt-2026-12-05.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-05.mp3",
+    "title": "Dyrenytt – lørdag 5. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: ",
+    "duration": 147,
+    "size": 2358252,
+    "pubdate": "Sat, 05 Dec 2026 10:01:57 +0200"
+  },
+  {
     "date": "2026-12-04",
     "file": "dyrenytt-2026-12-04.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-04.mp3",
@@ -288,15 +298,5 @@
     "duration": 461,
     "size": 7384063,
     "pubdate": "Fri, 06 Nov 2026 08:59:25 +0200"
-  },
-  {
-    "date": "2026-11-05",
-    "file": "dyrenytt-2026-11-05.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-05.mp3",
-    "title": "Dyrenytt – torsdag 5. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Funnet uten pote: – Fullstendig meningsløst og absurd; Hirvi har vært savnet i 24 dager: – Jeg har ikke gitt opp håpet; Bor alene for første gang; Tove Lo: – Kommer aldri til å sensurere den delen av meg selv",
-    "duration": 398,
-    "size": 6376064,
-    "pubdate": "Thu, 05 Nov 2026 08:59:52 +0200"
   }
 ]
