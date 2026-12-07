@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-07",
+    "file": "dyrenytt-2026-12-07.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-07.mp3",
+    "title": "Dyrenytt – mandag 7. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Nepal declares over 3,000 missing flood victims dead, easing insurance claims process",
+    "duration": 264,
+    "size": 4226111,
+    "pubdate": "Mon, 07 Dec 2026 10:34:53 +0200"
+  },
+  {
     "date": "2026-12-06",
     "file": "dyrenytt-2026-12-06.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-06.mp3",
@@ -288,15 +298,5 @@
     "duration": 308,
     "size": 4924160,
     "pubdate": "Sun, 08 Nov 2026 08:18:38 +0200"
-  },
-  {
-    "date": "2026-11-07",
-    "file": "dyrenytt-2026-11-07.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-07.mp3",
-    "title": "Dyrenytt – lørdag 7. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Saken i Nederland; Mistenker drap i Jämtland; Åpnet selvbetjent salg i hagen: – Ble helt utsolgt; Stoppet med sokker fulle av taranteller",
-    "duration": 325,
-    "size": 5201408,
-    "pubdate": "Sat, 07 Nov 2026 08:12:36 +0200"
   }
 ]
