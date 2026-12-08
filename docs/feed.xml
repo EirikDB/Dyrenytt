@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – tirsdag 8. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: En siste kjøretur; Charities urge action over ‘Frankenstein’ cat breeds; Contaminants in cat food: How to keep them under control; Georgia to jail people who obstruct capture of stray animals under proposed new law</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: En siste kjøretur; Charities urge action over ‘Frankenstein’ cat breeds; Contaminants in cat food: How to keep them under control; Georgia to jail people who obstruct capture of stray animals under proposed new law</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-08.mp3" length="4385354" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 13:01:20 +0200</pubDate>
+      <itunes:duration>4:34</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – mandag 7. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Nepal declares over 3,000 missing flood victims dead, easing insurance claims process</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Nepal declares over 3,000 missing flood victims dead, easing insurance claims process</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-09.mp3</guid>
       <pubDate>Mon, 09 Nov 2026 08:51:37 +0200</pubDate>
       <itunes:duration>6:35</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – søndag 8. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Skal skape klonede krigshunder; Barnepike døde sammen med 2 barn i flyulykke i Florida – søster deler trist detalj om hennes død; Vibeke og Ryan flyttet hjem til Tynset fra Trumps USA; Fann død hund i sjøen</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Skal skape klonede krigshunder; Barnepike døde sammen med 2 barn i flyulykke i Florida – søster deler trist detalj om hennes død; Vibeke og Ryan flyttet hjem til Tynset fra Trumps USA; Fann død hund i sjøen</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-08.mp3" length="4924160" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-08.mp3</guid>
-      <pubDate>Sun, 08 Nov 2026 08:18:38 +0200</pubDate>
-      <itunes:duration>5:08</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
