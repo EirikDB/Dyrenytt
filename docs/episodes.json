@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-09",
+    "file": "dyrenytt-2026-12-09.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-09.mp3",
+    "title": "Dyrenytt – onsdag 9. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Animal charities warn new UK-EU pet travel rules will encourage smuggling; Can Housing Societies Ban Pets Or Lifts? | Pet Owners' Rights In India (Video); Europe’s pet food industry faces growing competition for animal fats in 2027; It’s time for action on dog welfare",
+    "duration": 288,
+    "size": 4603110,
+    "pubdate": "Wed, 09 Dec 2026 13:41:53 +0200"
+  },
+  {
     "date": "2026-12-08",
     "file": "dyrenytt-2026-12-08.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-08.mp3",
@@ -288,15 +298,5 @@
     "duration": 428,
     "size": 6846849,
     "pubdate": "Tue, 10 Nov 2026 09:32:42 +0200"
-  },
-  {
-    "date": "2026-11-09",
-    "file": "dyrenytt-2026-11-09.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-09.mp3",
-    "title": "Dyrenytt – mandag 9. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Vinner av årets konkurranse; Vinterkarusell, deltakerrekord og gode prestasjoner i Ålesund; Kunsten å bo britisk – når hjemmet er viktigere enn interiørtrenden; BARNEREDAKSJONEN: Kropp, ritualer og myke puter i Bodø",
-    "duration": 395,
-    "size": 6321151,
-    "pubdate": "Mon, 09 Nov 2026 08:51:37 +0200"
   }
 ]

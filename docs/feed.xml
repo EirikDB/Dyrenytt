@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – onsdag 9. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Animal charities warn new UK-EU pet travel rules will encourage smuggling; Can Housing Societies Ban Pets Or Lifts? | Pet Owners' Rights In India (Video); Europe’s pet food industry faces growing competition for animal fats in 2027; It’s time for action on dog welfare</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Animal charities warn new UK-EU pet travel rules will encourage smuggling; Can Housing Societies Ban Pets Or Lifts? | Pet Owners' Rights In India (Video); Europe’s pet food industry faces growing competition for animal fats in 2027; It’s time for action on dog welfare</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-09.mp3" length="4603110" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 13:41:53 +0200</pubDate>
+      <itunes:duration>4:48</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – tirsdag 8. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: En siste kjøretur; Charities urge action over ‘Frankenstein’ cat breeds; Contaminants in cat food: How to keep them under control; Georgia to jail people who obstruct capture of stray animals under proposed new law</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: En siste kjøretur; Charities urge action over ‘Frankenstein’ cat breeds; Contaminants in cat food: How to keep them under control; Georgia to jail people who obstruct capture of stray animals under proposed new law</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-10.mp3</guid>
       <pubDate>Tue, 10 Nov 2026 09:32:42 +0200</pubDate>
       <itunes:duration>7:08</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – mandag 9. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Vinner av årets konkurranse; Vinterkarusell, deltakerrekord og gode prestasjoner i Ålesund; Kunsten å bo britisk – når hjemmet er viktigere enn interiørtrenden; BARNEREDAKSJONEN: Kropp, ritualer og myke puter i Bodø</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Vinner av årets konkurranse; Vinterkarusell, deltakerrekord og gode prestasjoner i Ålesund; Kunsten å bo britisk – når hjemmet er viktigere enn interiørtrenden; BARNEREDAKSJONEN: Kropp, ritualer og myke puter i Bodø</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-09.mp3" length="6321151" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-09.mp3</guid>
-      <pubDate>Mon, 09 Nov 2026 08:51:37 +0200</pubDate>
-      <itunes:duration>6:35</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
