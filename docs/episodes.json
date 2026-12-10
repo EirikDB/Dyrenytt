@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-10",
+    "file": "dyrenytt-2026-12-10.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-10.mp3",
+    "title": "Dyrenytt – torsdag 10. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Meatly survey finds pet owners want answers on meat sourcing; MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027; Charities fear exploitation of UK-EU pet travel exemption; Dog trainer sentenced after physically abusing two dogs who later died",
+    "duration": 333,
+    "size": 5327435,
+    "pubdate": "Thu, 10 Dec 2026 16:35:54 +0200"
+  },
+  {
     "date": "2026-12-09",
     "file": "dyrenytt-2026-12-09.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-09.mp3",
@@ -288,15 +298,5 @@
     "duration": 443,
     "size": 7085696,
     "pubdate": "Wed, 11 Nov 2026 08:45:09 +0200"
-  },
-  {
-    "date": "2026-11-10",
-    "file": "dyrenytt-2026-11-10.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-10.mp3",
-    "title": "Dyrenytt – tirsdag 10. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Nye Claude knuser rekorder – bygde eget operativsystem; Sendte en melding på Instagram. Nå er de gift.; Narkohunder er lite treffsikre, viser internasjonale studier. Norsk politi har ikke oversikt; Ble nabolagets helt: Eliah (19) reddet både hund og hus fra brann",
-    "duration": 428,
-    "size": 6846849,
-    "pubdate": "Tue, 10 Nov 2026 09:32:42 +0200"
   }
 ]
