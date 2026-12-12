@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-12",
+    "file": "dyrenytt-2026-12-12.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-12.mp3",
+    "title": "Dyrenytt – lørdag 12. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Defra and Food Standards Agency to host SPS information sessions; UK pet care retailer Pets at Home announces revenue growth; The dog that did not bark",
+    "duration": 302,
+    "size": 4830900,
+    "pubdate": "Sat, 12 Dec 2026 16:55:24 +0200"
+  },
+  {
     "date": "2026-12-11",
     "file": "dyrenytt-2026-12-11.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-11.mp3",
@@ -288,15 +298,5 @@
     "duration": 388,
     "size": 6207104,
     "pubdate": "Fri, 13 Nov 2026 08:56:31 +0200"
-  },
-  {
-    "date": "2026-11-12",
-    "file": "dyrenytt-2026-11-12.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-12.mp3",
-    "title": "Dyrenytt – torsdag 12. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Frykter at «Panda» nærmer seg riksveien: – Forferdelig vanskelig; Ekspropriasjon: Frp støtter Sp men lanserer plan B i tilfelle Høyre «svikter» om reinbeite; Vil avle fram bedre militære tjenestehunder; Advarer dyreeiere: Ulykkene skyter i været",
-    "duration": 513,
-    "size": 8213121,
-    "pubdate": "Thu, 12 Nov 2026 09:24:23 +0200"
   }
 ]

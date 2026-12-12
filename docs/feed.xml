@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – lørdag 12. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Defra and Food Standards Agency to host SPS information sessions; UK pet care retailer Pets at Home announces revenue growth; The dog that did not bark</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Defra and Food Standards Agency to host SPS information sessions; UK pet care retailer Pets at Home announces revenue growth; The dog that did not bark</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-12.mp3" length="4830900" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 16:55:24 +0200</pubDate>
+      <itunes:duration>5:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – fredag 11. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: New EU-UK agreement – what does it mean for you?; Pet passports to return for UK–EU travel from March 2028; Naturewatch unites Parliamentarians and vets at Westminster in fight to end 'big business' puppy farming</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: New EU-UK agreement – what does it mean for you?; Pet passports to return for UK–EU travel from March 2028; Naturewatch unites Parliamentarians and vets at Westminster in fight to end 'big business' puppy farming</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-13.mp3</guid>
       <pubDate>Fri, 13 Nov 2026 08:56:31 +0200</pubDate>
       <itunes:duration>6:28</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – torsdag 12. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Frykter at «Panda» nærmer seg riksveien: – Forferdelig vanskelig; Ekspropriasjon: Frp støtter Sp men lanserer plan B i tilfelle Høyre «svikter» om reinbeite; Vil avle fram bedre militære tjenestehunder; Advarer dyreeiere: Ulykkene skyter i været</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Frykter at «Panda» nærmer seg riksveien: – Forferdelig vanskelig; Ekspropriasjon: Frp støtter Sp men lanserer plan B i tilfelle Høyre «svikter» om reinbeite; Vil avle fram bedre militære tjenestehunder; Advarer dyreeiere: Ulykkene skyter i været</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-12.mp3" length="8213121" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-12.mp3</guid>
-      <pubDate>Thu, 12 Nov 2026 09:24:23 +0200</pubDate>
-      <itunes:duration>8:33</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
