@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – søndag 13. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Korea among easiest destinations to travel with dogs: report; The House Article | Herd It All Before: How Animals Shaped The Brexit Debate</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Korea among easiest destinations to travel with dogs: report; The House Article | Herd It All Before: How Animals Shaped The Brexit Debate</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-13.mp3" length="3386015" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-13.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 15:36:55 +0200</pubDate>
+      <itunes:duration>3:32</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – lørdag 12. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Defra and Food Standards Agency to host SPS information sessions; UK pet care retailer Pets at Home announces revenue growth; The dog that did not bark</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Defra and Food Standards Agency to host SPS information sessions; UK pet care retailer Pets at Home announces revenue growth; The dog that did not bark</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-14.mp3</guid>
       <pubDate>Sat, 14 Nov 2026 08:43:03 +0200</pubDate>
       <itunes:duration>5:27</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – fredag 13. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Amerikanere vil klone hunder for krig; Hvorfor mjauer katten? Forskere har nå avslørt hva den egentlig prøver å fortelle deg; Rykket ut til singelulykke; Om å vinne over frykta</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Amerikanere vil klone hunder for krig; Hvorfor mjauer katten? Forskere har nå avslørt hva den egentlig prøver å fortelle deg; Rykket ut til singelulykke; Om å vinne over frykta</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-13.mp3" length="6207104" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-13.mp3</guid>
-      <pubDate>Fri, 13 Nov 2026 08:56:31 +0200</pubDate>
-      <itunes:duration>6:28</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-13",
+    "file": "dyrenytt-2026-12-13.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-13.mp3",
+    "title": "Dyrenytt – søndag 13. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Korea among easiest destinations to travel with dogs: report; The House Article | Herd It All Before: How Animals Shaped The Brexit Debate",
+    "duration": 212,
+    "size": 3386015,
+    "pubdate": "Sun, 13 Dec 2026 15:36:55 +0200"
+  },
+  {
     "date": "2026-12-12",
     "file": "dyrenytt-2026-12-12.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-12.mp3",
@@ -288,15 +298,5 @@
     "duration": 327,
     "size": 5225601,
     "pubdate": "Sat, 14 Nov 2026 08:43:03 +0200"
-  },
-  {
-    "date": "2026-11-13",
-    "file": "dyrenytt-2026-11-13.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-13.mp3",
-    "title": "Dyrenytt – fredag 13. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Amerikanere vil klone hunder for krig; Hvorfor mjauer katten? Forskere har nå avslørt hva den egentlig prøver å fortelle deg; Rykket ut til singelulykke; Om å vinne over frykta",
-    "duration": 388,
-    "size": 6207104,
-    "pubdate": "Fri, 13 Nov 2026 08:56:31 +0200"
   }
 ]
