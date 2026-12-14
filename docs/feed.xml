@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – mandag 14. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Argentina's traceability platform prepares beef exports for EU deforestation rules; South Korea to Ban Animal Abusers from Pet Ownership and Tighten Regulations by 2027</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Argentina's traceability platform prepares beef exports for EU deforestation rules; South Korea to Ban Animal Abusers from Pet Ownership and Tighten Regulations by 2027</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-14.mp3" length="4495278" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-14.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 16:31:03 +0200</pubDate>
+      <itunes:duration>4:41</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – søndag 13. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Korea among easiest destinations to travel with dogs: report; The House Article | Herd It All Before: How Animals Shaped The Brexit Debate</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Korea among easiest destinations to travel with dogs: report; The House Article | Herd It All Before: How Animals Shaped The Brexit Debate</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-15.mp3</guid>
       <pubDate>Sun, 15 Nov 2026 08:48:51 +0200</pubDate>
       <itunes:duration>8:30</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – lørdag 14. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Artrose hos hund: Symptomer, behandling og forebygging; 2.400 flaggermus lagret i bøtter med sprit, skal endelig ryddes; Har dyr forskjellige blodtyper, slik som oss mennesker?; – Tror ikke folk har visst at Egil har hatt kjæreste</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Artrose hos hund: Symptomer, behandling og forebygging; 2.400 flaggermus lagret i bøtter med sprit, skal endelig ryddes; Har dyr forskjellige blodtyper, slik som oss mennesker?; – Tror ikke folk har visst at Egil har hatt kjæreste</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-14.mp3" length="5225601" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-14.mp3</guid>
-      <pubDate>Sat, 14 Nov 2026 08:43:03 +0200</pubDate>
-      <itunes:duration>5:27</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

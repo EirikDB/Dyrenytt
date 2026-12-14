@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-14",
+    "file": "dyrenytt-2026-12-14.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-14.mp3",
+    "title": "Dyrenytt – mandag 14. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Argentina's traceability platform prepares beef exports for EU deforestation rules; South Korea to Ban Animal Abusers from Pet Ownership and Tighten Regulations by 2027",
+    "duration": 281,
+    "size": 4495278,
+    "pubdate": "Mon, 14 Dec 2026 16:31:03 +0200"
+  },
+  {
     "date": "2026-12-13",
     "file": "dyrenytt-2026-12-13.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-13.mp3",
@@ -288,15 +298,5 @@
     "duration": 510,
     "size": 8157825,
     "pubdate": "Sun, 15 Nov 2026 08:48:51 +0200"
-  },
-  {
-    "date": "2026-11-14",
-    "file": "dyrenytt-2026-11-14.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-14.mp3",
-    "title": "Dyrenytt – lørdag 14. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Artrose hos hund: Symptomer, behandling og forebygging; 2.400 flaggermus lagret i bøtter med sprit, skal endelig ryddes; Har dyr forskjellige blodtyper, slik som oss mennesker?; – Tror ikke folk har visst at Egil har hatt kjæreste",
-    "duration": 327,
-    "size": 5225601,
-    "pubdate": "Sat, 14 Nov 2026 08:43:03 +0200"
   }
 ]
