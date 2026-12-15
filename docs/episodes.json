@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-16",
+    "file": "dyrenytt-2026-12-16.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-16.mp3",
+    "title": "Dyrenytt – onsdag 16. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Pågripelsen i Sveio: Drapssiktede var ikke bevæpnet; EU Parliament committees strengthen Industrial Accelerator Act, but steel and cement targets fall short",
+    "duration": 178,
+    "size": 2854016,
+    "pubdate": "Wed, 16 Dec 2026 01:20:14 +0200"
+  },
+  {
     "date": "2026-12-15",
     "file": "dyrenytt-2026-12-15.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-15.mp3",
@@ -288,15 +298,5 @@
     "duration": 403,
     "size": 6452865,
     "pubdate": "Tue, 17 Nov 2026 10:07:46 +0200"
-  },
-  {
-    "date": "2026-11-16",
-    "file": "dyrenytt-2026-11-16.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-16.mp3",
-    "title": "Dyrenytt – mandag 16. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Katten Isaac gjenforent med sin 13-årige eier etter bygningskollaps i New York; Fra syltetøy til kraftfôrautomat: Slik tester elevene på Storsteigen ut gründerdrømmen; Norge mangler tall på hvor gode narkohundene er. Likevel vil tre partier ha dem inn på skolene; Vil bli landets beste",
-    "duration": 439,
-    "size": 7017728,
-    "pubdate": "Mon, 16 Nov 2026 08:46:53 +0200"
   }
 ]

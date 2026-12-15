@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – onsdag 16. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Pågripelsen i Sveio: Drapssiktede var ikke bevæpnet; EU Parliament committees strengthen Industrial Accelerator Act, but steel and cement targets fall short</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Pågripelsen i Sveio: Drapssiktede var ikke bevæpnet; EU Parliament committees strengthen Industrial Accelerator Act, but steel and cement targets fall short</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-16.mp3" length="2854016" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 01:20:14 +0200</pubDate>
+      <itunes:duration>2:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – tirsdag 15. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Siri trodde katten Bagheera var død – ble funnet i live etter elleve år; Dyrevelferd, Veterinær | Blir kontaktet om flere dyr i uken: – Skal ikke koste noe å finne ut av hvor de hører hjemme; – Hvor stor ishall får man egentlig for 0 kroner?; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Siri trodde katten Bagheera var død – ble funnet i live etter elleve år; Dyrevelferd, Veterinær | Blir kontaktet om flere dyr i uken: – Skal ikke koste noe å finne ut av hvor de hører hjemme; – Hvor stor ishall får man egentlig for 0 kroner?; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-17.mp3</guid>
       <pubDate>Tue, 17 Nov 2026 10:07:46 +0200</pubDate>
       <itunes:duration>6:43</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – mandag 16. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Katten Isaac gjenforent med sin 13-årige eier etter bygningskollaps i New York; Fra syltetøy til kraftfôrautomat: Slik tester elevene på Storsteigen ut gründerdrømmen; Norge mangler tall på hvor gode narkohundene er. Likevel vil tre partier ha dem inn på skolene; Vil bli landets beste</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Katten Isaac gjenforent med sin 13-årige eier etter bygningskollaps i New York; Fra syltetøy til kraftfôrautomat: Slik tester elevene på Storsteigen ut gründerdrømmen; Norge mangler tall på hvor gode narkohundene er. Likevel vil tre partier ha dem inn på skolene; Vil bli landets beste</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-16.mp3" length="7017728" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-16.mp3</guid>
-      <pubDate>Mon, 16 Nov 2026 08:46:53 +0200</pubDate>
-      <itunes:duration>7:19</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
