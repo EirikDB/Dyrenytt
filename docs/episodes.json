@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-15",
+    "file": "dyrenytt-2026-12-15.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-15.mp3",
+    "title": "Dyrenytt – tirsdag 15. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Siri trodde katten Bagheera var død – ble funnet i live etter elleve år; Dyrevelferd, Veterinær | Blir kontaktet om flere dyr i uken: – Skal ikke koste noe å finne ut av hvor de hører hjemme; – Hvor stor ishall får man egentlig for 0 kroner?; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets",
+    "duration": 501,
+    "size": 8010753,
+    "pubdate": "Tue, 15 Dec 2026 21:39:28 +0200"
+  },
+  {
     "date": "2026-12-14",
     "file": "dyrenytt-2026-12-14.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-14.mp3",
@@ -288,15 +298,5 @@
     "duration": 439,
     "size": 7017728,
     "pubdate": "Mon, 16 Nov 2026 08:46:53 +0200"
-  },
-  {
-    "date": "2026-11-15",
-    "file": "dyrenytt-2026-11-15.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-15.mp3",
-    "title": "Dyrenytt – søndag 15. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Hvor går forholdet mellom USA og Israel?; Det var tøft å være katt i Det gamle Egypt, tror forskere; Hun har vakt oppsikt i nabolaget - møt minigrisen Peppa; KI-forsker advarer: - Det skjer mye rart",
-    "duration": 510,
-    "size": 8157825,
-    "pubdate": "Sun, 15 Nov 2026 08:48:51 +0200"
   }
 ]

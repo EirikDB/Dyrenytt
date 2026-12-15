@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – tirsdag 15. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Siri trodde katten Bagheera var død – ble funnet i live etter elleve år; Dyrevelferd, Veterinær | Blir kontaktet om flere dyr i uken: – Skal ikke koste noe å finne ut av hvor de hører hjemme; – Hvor stor ishall får man egentlig for 0 kroner?; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Siri trodde katten Bagheera var død – ble funnet i live etter elleve år; Dyrevelferd, Veterinær | Blir kontaktet om flere dyr i uken: – Skal ikke koste noe å finne ut av hvor de hører hjemme; – Hvor stor ishall får man egentlig for 0 kroner?; Spain approves national ID system for microchipping all dogs and cats before two-months-old - and also ferrets</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-15.mp3" length="8010753" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-15.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 21:39:28 +0200</pubDate>
+      <itunes:duration>8:21</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – mandag 14. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Argentina's traceability platform prepares beef exports for EU deforestation rules; South Korea to Ban Animal Abusers from Pet Ownership and Tighten Regulations by 2027</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Argentina's traceability platform prepares beef exports for EU deforestation rules; South Korea to Ban Animal Abusers from Pet Ownership and Tighten Regulations by 2027</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-16.mp3</guid>
       <pubDate>Mon, 16 Nov 2026 08:46:53 +0200</pubDate>
       <itunes:duration>7:19</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – søndag 15. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Hvor går forholdet mellom USA og Israel?; Det var tøft å være katt i Det gamle Egypt, tror forskere; Hun har vakt oppsikt i nabolaget - møt minigrisen Peppa; KI-forsker advarer: - Det skjer mye rart</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Hvor går forholdet mellom USA og Israel?; Det var tøft å være katt i Det gamle Egypt, tror forskere; Hun har vakt oppsikt i nabolaget - møt minigrisen Peppa; KI-forsker advarer: - Det skjer mye rart</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-15.mp3" length="8157825" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-15.mp3</guid>
-      <pubDate>Sun, 15 Nov 2026 08:48:51 +0200</pubDate>
-      <itunes:duration>8:30</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

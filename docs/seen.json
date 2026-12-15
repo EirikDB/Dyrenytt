@@ -49,11 +49,6 @@
   "pubts": 1796900242,
   "covered_ts": 1796913354
  },
- " motorsyklist omkom i ulykke": {
-  "title": "(+) Motorsyklist omkom i ulykke",
-  "pubts": 1793367032,
-  "covered_ts": 1793426157
- },
  "msd animal health launches nationwide pet parasite roadshow": {
   "title": "MSD Animal Health launches nationwide pet parasite roadshow",
   "pubts": 1793394064,
@@ -176,13 +171,8 @@
  },
  "katten larry tilbake etter helsedrama": {
   "title": "Katten Larry tilbake etter helsedrama",
-  "pubts": 1794804474,
-  "covered_ts": 1794811613
- },
- "deler gladnyhet": {
-  "title": "Deler gladnyhet",
-  "pubts": 1793350857,
-  "covered_ts": 1793426157
+  "pubts": 1795075200,
+  "covered_ts": 1797363568
  },
  "ny rapport norge ligger etter på 20 av 23 naturmål": {
   "title": "Ny rapport: Norge ligger etter på 20 av 23 naturmål",
@@ -277,97 +267,17 @@
  "microchipping for dogs cats and ferrets to become mandatory": {
   "title": "Microchipping for dogs, cats, and ferrets to become mandatory",
   "pubts": 1794492000,
-  "covered_ts": 1795938130
+  "covered_ts": 1797363568
  },
  "stjørdal mann i 20årene omkom under militærøvelse": {
   "title": "Stjørdal: Mann i 20-årene omkom under militærøvelse",
   "pubts": 1796988193,
   "covered_ts": 1797002878
  },
- "kvinne tiltalt for overgrep mot hund hevder det var selvforsvar": {
-  "title": "Kvinne tiltalt for overgrep mot hund: Hevder det var selvforsvar",
-  "pubts": 1793414898,
-  "covered_ts": 1793426157
- },
- "nina var lei av å reise langt  nå satser hun hjemme": {
-  "title": "Nina var lei av å reise langt – nå satser hun hjemme",
-  "pubts": 1793394000,
-  "covered_ts": 1793426157
- },
- "har du alt på plass hvis det skulle skje en krise det har ordføreren": {
-  "title": "Har du alt på plass hvis det skulle skje en krise? Det har ordføreren",
-  "pubts": 1793392200,
-  "covered_ts": 1793426157
- },
- "hundeeierne på fåset tapte i retten  må flytte": {
-  "title": "Hundeeierne på Fåset tapte i retten – må flytte",
-  "pubts": 1793380859,
-  "covered_ts": 1793426157
- },
- "loppa kommunes høringssvar om båttilbudet fra 2030": {
-  "title": "Loppa kommunes høringssvar om båttilbudet fra 2030",
-  "pubts": 1793379103,
-  "covered_ts": 1793426157
- },
- "fem uhyggelige samarbeidsspill til halloween": {
-  "title": "Fem (u)hyggelige samarbeidsspill til Halloween",
-  "pubts": 1793375051,
-  "covered_ts": 1793426157
- },
- "portrettet suser avgårde": {
-  "title": "Portrettet: Suser avgårde",
-  "pubts": 1793371247,
-  "covered_ts": 1793426157
- },
- "strupes i statsbudsjettet nå kan det være over og ut for protestfestivalen": {
-  "title": "Strupes i statsbudsjettet. Nå kan det være over og ut for Protestfestivalen",
-  "pubts": 1793370174,
-  "covered_ts": 1793426157
- },
- "julia min julia": {
-  "title": "Julia, min Julia",
-  "pubts": 1793368919,
-  "covered_ts": 1793426157
- },
- "språkglede i klasserommet": {
-  "title": "Språkglede i klasserommet",
-  "pubts": 1793366781,
-  "covered_ts": 1793426157
- },
- "fiskens helse betyr alt": {
-  "title": "-Fiskens helse betyr alt",
-  "pubts": 1793366268,
-  "covered_ts": 1793426157
- },
- "bakteriene blomstrer i markavannet  kan endre seg raskt": {
-  "title": "Bakteriene blomstrer i markavannet: – Kan endre seg raskt",
-  "pubts": 1793365257,
-  "covered_ts": 1793426157
- },
- "ser du likheten": {
-  "title": "Ser du likheten?",
-  "pubts": 1793365124,
-  "covered_ts": 1793426157
- },
- " av og til er vi som en lat og feit katt i tromsø": {
-  "title": "– Av og til er vi som en lat og feit katt i Tromsø",
-  "pubts": 1793363030,
-  "covered_ts": 1793426157
- },
  "2400 flaggermus lagret i bøtter med sprit skal endelig ryddes": {
   "title": "2400 flaggermus lagret i bøtter med sprit, skal endelig ryddes",
   "pubts": 1794611042,
   "covered_ts": 1794638583
- },
- "anker eufy robot vacuum omni e35 gir et sunnere hjem": {
-  "title": "Anker eufy Robot Vacuum Omni E35 gir et sunnere hjem",
-  "pubts": 1793356221,
-  "covered_ts": 1793426157
- },
- "var på vei til halloweenfest ble stoppet av politiet": {
-  "title": "Var på vei til halloween-fest. Ble stoppet av politiet",
-  "pubts": 1793425381,
-  "covered_ts": 1793426157
  },
  "eigenberedskap  sjekkliste": {
   "title": "Eigenberedskap - sjekkliste",
@@ -2998,5 +2908,95 @@
   "title": "Sveio-drapet: Siktet mann er fortsatt på frifot: – Kan være farlig",
   "pubts": 1797244892,
   "covered_ts": 1797258663
+ },
+ "dyrevelferd veterinær  blir kontaktet om flere dyr i uken  skal ikke koste noe å finne ut av hvor de hører hjemme": {
+  "title": "Dyrevelferd, Veterinær | Blir kontaktet om flere dyr i uken: – Skal ikke koste noe å finne ut av hvor de hører hjemme",
+  "pubts": 1795334400,
+  "covered_ts": 1797363568
+ },
+ " hvor stor ishall får man egentlig for 0 kroner": {
+  "title": "– Hvor stor ishall får man egentlig for 0 kroner?",
+  "pubts": 1797268156,
+  "covered_ts": 1797363568
+ },
+ "dyrlegen  vi får inn mange dyr når det nærmer seg jul": {
+  "title": "Dyrlegen: – Vi får inn mange dyr når det nærmer seg jul",
+  "pubts": 1797224748,
+  "covered_ts": 1797363568
+ },
+ "katten klarer seg  en myte": {
+  "title": "Katten klarer seg – en myte?",
+  "pubts": 1797075482,
+  "covered_ts": 1797363568
+ },
+ "var slem med hundene dømt til å betale bot": {
+  "title": "Var slem med hundene. Dømt til å betale bot",
+  "pubts": 1797262442,
+  "covered_ts": 1797363568
+ },
+ "ålgård narkotika  hund fikk i seg hasj på lekeplass  ble veldig syk": {
+  "title": "Ålgård, Narkotika | Hund fikk i seg hasj på lekeplass: – Ble veldig syk",
+  "pubts": 1797048000,
+  "covered_ts": 1797363568
+ },
+ " hunden linux skal ha fått en testikkel til": {
+  "title": "(+) Hunden Linux skal ha fått en testikkel til",
+  "pubts": 1797279780,
+  "covered_ts": 1797363568
+ },
+ "coolty meats cultivated dog food lands on european shelves a first for the region": {
+  "title": "Coolty Meat’s Cultivated Dog Food Lands on European Shelves, A First for the Region",
+  "pubts": 1797344620,
+  "covered_ts": 1797363568
+ },
+ "exclusive zoetis set to be hit with eu antitrust charges over rival dog pain medicine sources say": {
+  "title": "EXCLUSIVE: Zoetis set to be hit with EU antitrust charges over rival dog pain medicine, sources say",
+  "pubts": 1797354398,
+  "covered_ts": 1797363568
+ },
+ "the lang cat 2026 advice gap report why the uk financial advice gap is widening": {
+  "title": "The Lang Cat 2026 Advice Gap Report: Why the UK Financial Advice Gap is Widening",
+  "pubts": 1797336294,
+  "covered_ts": 1797363568
+ },
+ "pembrokeshire woman neglected two dogs and a cat kept at her home": {
+  "title": "Pembrokeshire woman neglected two dogs and a cat kept at her home",
+  "pubts": 1797335520,
+  "covered_ts": 1797363568
+ },
+ "dyrevelferd kjæledyr  jula kan bli livstruende for de firbeinte  dette bør du passe på": {
+  "title": "Dyrevelferd, Kjæledyr | Jula kan bli livstruende for de firbeinte: – Dette bør du passe på",
+  "pubts": 1796457600,
+  "covered_ts": 1797363568
+ },
+ "rystende laksebilder  dårlig dyrevelferd er en tikkende omdømmebombe for norsk oppdrett  dyrevernalliansen": {
+  "title": "Rystende laksebilder: – Dårlig dyrevelferd er en tikkende omdømmebombe for norsk oppdrett | Dyrevernalliansen",
+  "pubts": 1797318680,
+  "covered_ts": 1797363568
+ },
+ "norsk robot gjør at bonden kan sprøyte mindre nå ber grnderen mattilsynet om hjelp": {
+  "title": "Norsk robot gjør at bonden kan sprøyte mindre. Nå ber gründeren Mattilsynet om hjelp",
+  "pubts": 1797270343,
+  "covered_ts": 1797363568
+ },
+ " landbruket er ekstra utsatt for påvirkning": {
+  "title": "– Landbruket er ekstra utsatt for påvirkning",
+  "pubts": 1797238091,
+  "covered_ts": 1797363568
+ },
+ "hvalsafari dyrevelferd  vi som lever av hvalopplevelser ønsker også tydeligere rammer": {
+  "title": "Hvalsafari, Dyrevelferd | Vi som lever av hvalopplevelser, ønsker også tydeligere rammer",
+  "pubts": 1796768924,
+  "covered_ts": 1797363568
+ },
+ "emilie enger mehl i pengekrøll med stortinget": {
+  "title": "Emilie Enger Mehl i pengekrøll med Stortinget",
+  "pubts": 1797350506,
+  "covered_ts": 1797363568
+ },
+ "slik vil regjeringen gjøre lærerne bedre rustet": {
+  "title": "Slik vil regjeringen gjøre lærerne bedre rustet",
+  "pubts": 1797362347,
+  "covered_ts": 1797363568
  }
 }
