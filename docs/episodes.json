@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-17",
+    "file": "dyrenytt-2026-12-17.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-17.mp3",
+    "title": "Dyrenytt – torsdag 17. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Investigation exposes live animal sales at Italian markets; Båndet til kjæledyr kan være sterkere enn mange tror. For Cecilie var hunden som en samboer; Fant valpen igjen etter fem dager ute i kulden",
+    "duration": 395,
+    "size": 6315393,
+    "pubdate": "Thu, 17 Dec 2026 08:08:07 +0200"
+  },
+  {
     "date": "2026-12-16",
     "file": "dyrenytt-2026-12-16.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-16.mp3",
@@ -288,15 +298,5 @@
     "duration": 389,
     "size": 6225920,
     "pubdate": "Wed, 18 Nov 2026 09:42:04 +0200"
-  },
-  {
-    "date": "2026-11-17",
-    "file": "dyrenytt-2026-11-17.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-17.mp3",
-    "title": "Dyrenytt – tirsdag 17. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Personopplysninger på avveie: – Del så lite som mulig; Var «død» i elleve år: Så dukket katten Bagheera (15) opp; Katt rømte fra Fauske, dukket opp i Elverum, 11 år senere; Nytt hundevirus i Norge",
-    "duration": 403,
-    "size": 6452865,
-    "pubdate": "Tue, 17 Nov 2026 10:07:46 +0200"
   }
 ]
