@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – fredag 18. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Stenger dyrlegekontoret etter 41 år i yrket; - Jeg mistet ikke bare et kjæledyr; Dagens horoskop, se horoskopet for de 12 stjernetegnene i dag, 17. desember 2026: De som er født under Kaninens tegn vil oppleve lykke i økonomien.; Thinking of getting a pet this Christmas? Look beyond the wish list</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Stenger dyrlegekontoret etter 41 år i yrket; - Jeg mistet ikke bare et kjæledyr; Dagens horoskop, se horoskopet for de 12 stjernetegnene i dag, 17. desember 2026: De som er født under Kaninens tegn vil oppleve lykke i økonomien.; Thinking of getting a pet this Christmas? Look beyond the wish list</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-18.mp3" length="5840000" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 07:37:35 +0200</pubDate>
+      <itunes:duration>6:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – torsdag 17. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Investigation exposes live animal sales at Italian markets; Båndet til kjæledyr kan være sterkere enn mange tror. For Cecilie var hunden som en samboer; Fant valpen igjen etter fem dager ute i kulden</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Investigation exposes live animal sales at Italian markets; Båndet til kjæledyr kan være sterkere enn mange tror. For Cecilie var hunden som en samboer; Fant valpen igjen etter fem dager ute i kulden</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-19.mp3</guid>
       <pubDate>Thu, 19 Nov 2026 09:39:05 +0200</pubDate>
       <itunes:duration>6:44</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – onsdag 18. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Her er Norges ti mest populære kattetyper; Til å bli kvalm av; Advarer om «nihilistisk» terror i Norge; 7 interiørvalg som ser flotte ut på bilder, men gjør hverdagen vanskeligere</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Her er Norges ti mest populære kattetyper; Til å bli kvalm av; Advarer om «nihilistisk» terror i Norge; 7 interiørvalg som ser flotte ut på bilder, men gjør hverdagen vanskeligere</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-18.mp3" length="6225920" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-18.mp3</guid>
-      <pubDate>Wed, 18 Nov 2026 09:42:04 +0200</pubDate>
-      <itunes:duration>6:29</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

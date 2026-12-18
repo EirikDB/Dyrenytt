@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-18",
+    "file": "dyrenytt-2026-12-18.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-18.mp3",
+    "title": "Dyrenytt – fredag 18. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Stenger dyrlegekontoret etter 41 år i yrket; - Jeg mistet ikke bare et kjæledyr; Dagens horoskop, se horoskopet for de 12 stjernetegnene i dag, 17. desember 2026: De som er født under Kaninens tegn vil oppleve lykke i økonomien.; Thinking of getting a pet this Christmas? Look beyond the wish list",
+    "duration": 365,
+    "size": 5840000,
+    "pubdate": "Fri, 18 Dec 2026 07:37:35 +0200"
+  },
+  {
     "date": "2026-12-17",
     "file": "dyrenytt-2026-12-17.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-17.mp3",
@@ -288,15 +298,5 @@
     "duration": 404,
     "size": 6460161,
     "pubdate": "Thu, 19 Nov 2026 09:39:05 +0200"
-  },
-  {
-    "date": "2026-11-18",
-    "file": "dyrenytt-2026-11-18.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-18.mp3",
-    "title": "Dyrenytt – onsdag 18. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Her er Norges ti mest populære kattetyper; Til å bli kvalm av; Advarer om «nihilistisk» terror i Norge; 7 interiørvalg som ser flotte ut på bilder, men gjør hverdagen vanskeligere",
-    "duration": 389,
-    "size": 6225920,
-    "pubdate": "Wed, 18 Nov 2026 09:42:04 +0200"
   }
 ]
