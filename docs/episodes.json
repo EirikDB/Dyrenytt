@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-19",
+    "file": "dyrenytt-2026-12-19.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-19.mp3",
+    "title": "Dyrenytt – lørdag 19. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Siste: Jakter brannårsaken – fant død hund i huset; Towards a modern equine traceability system; Guiding clients toward trustworthy pet health information in the age of AI - American Animal Hospital Association; Farm bill clears Congress with pet food provisions",
+    "duration": 279,
+    "size": 4460673,
+    "pubdate": "Sat, 19 Dec 2026 07:28:30 +0200"
+  },
+  {
     "date": "2026-12-18",
     "file": "dyrenytt-2026-12-18.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-18.mp3",
@@ -288,15 +298,5 @@
     "duration": 363,
     "size": 5811968,
     "pubdate": "Fri, 20 Nov 2026 09:30:14 +0200"
-  },
-  {
-    "date": "2026-11-19",
-    "file": "dyrenytt-2026-11-19.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-19.mp3",
-    "title": "Dyrenytt – torsdag 19. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Veterangruppe med 4600 medlemmer skal være kapret; Nordmenn har forstått noe om belysning som mange fortsatt overser; Når kontrollapparatet koster 1,8 milliarder – hvem kontrollerer kontrollørene?; Kjører V70-en til EU-kontroll med nerver i magen",
-    "duration": 404,
-    "size": 6460161,
-    "pubdate": "Thu, 19 Nov 2026 09:39:05 +0200"
   }
 ]
