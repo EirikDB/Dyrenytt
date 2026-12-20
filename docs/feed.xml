@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – søndag 20. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Jobbet gjennom natten: – Massive skader; BARK Act Could Put More Food in the Bowls of Alexandria’s Shelter Pets; Pets are surprise beneficiaries of the UK’s wellness boom</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Jobbet gjennom natten: – Massive skader; BARK Act Could Put More Food in the Bowls of Alexandria’s Shelter Pets; Pets are surprise beneficiaries of the UK’s wellness boom</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-20.mp3" length="4531713" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:17:53 +0200</pubDate>
+      <itunes:duration>4:43</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – lørdag 19. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Siste: Jakter brannårsaken – fant død hund i huset; Towards a modern equine traceability system; Guiding clients toward trustworthy pet health information in the age of AI - American Animal Hospital Association; Farm bill clears Congress with pet food provisions</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Siste: Jakter brannårsaken – fant død hund i huset; Towards a modern equine traceability system; Guiding clients toward trustworthy pet health information in the age of AI - American Animal Hospital Association; Farm bill clears Congress with pet food provisions</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-21.mp3</guid>
       <pubDate>Sat, 21 Nov 2026 09:24:55 +0200</pubDate>
       <itunes:duration>8:15</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – fredag 20. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: - Jeg hadde fått hets; Besøker senioruniversitetet: Hva får ei ung jente til å dra til verdens tøffeste hundeløp?; Med en gang jeg lastet ned Chat GPT, ble jeg avhengig; Derfor skjøt han katten til Carola</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: - Jeg hadde fått hets; Besøker senioruniversitetet: Hva får ei ung jente til å dra til verdens tøffeste hundeløp?; Med en gang jeg lastet ned Chat GPT, ble jeg avhengig; Derfor skjøt han katten til Carola</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-20.mp3" length="5811968" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-20.mp3</guid>
-      <pubDate>Fri, 20 Nov 2026 09:30:14 +0200</pubDate>
-      <itunes:duration>6:03</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
