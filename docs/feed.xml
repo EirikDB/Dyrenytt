@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – mandag 21. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Briefing: Family law and what happens when pets get caught in relationship breakdown</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Briefing: Family law and what happens when pets get caught in relationship breakdown</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-21.mp3" length="6521216" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 07:54:53 +0200</pubDate>
+      <itunes:duration>6:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – søndag 20. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Jobbet gjennom natten: – Massive skader; BARK Act Could Put More Food in the Bowls of Alexandria’s Shelter Pets; Pets are surprise beneficiaries of the UK’s wellness boom</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Jobbet gjennom natten: – Massive skader; BARK Act Could Put More Food in the Bowls of Alexandria’s Shelter Pets; Pets are surprise beneficiaries of the UK’s wellness boom</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-22.mp3</guid>
       <pubDate>Sun, 22 Nov 2026 09:05:23 +0200</pubDate>
       <itunes:duration>7:32</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – lørdag 21. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Storbritannia og EU inngår største avtale siden Brexit; Black Week: De 20 beste kjøpene den 21. november; – Ingenting kunne ha reddet henne; Nina (36) sa opp den trygge jobben og satset sparepengene: – Gått fra 100 til 300 prosent jobb</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Storbritannia og EU inngår største avtale siden Brexit; Black Week: De 20 beste kjøpene den 21. november; – Ingenting kunne ha reddet henne; Nina (36) sa opp den trygge jobben og satset sparepengene: – Gått fra 100 til 300 prosent jobb</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-21.mp3" length="7917825" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-21.mp3</guid>
-      <pubDate>Sat, 21 Nov 2026 09:24:55 +0200</pubDate>
-      <itunes:duration>8:15</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

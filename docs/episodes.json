@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-21",
+    "file": "dyrenytt-2026-12-21.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-21.mp3",
+    "title": "Dyrenytt – mandag 21. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Briefing: Family law and what happens when pets get caught in relationship breakdown",
+    "duration": 407,
+    "size": 6521216,
+    "pubdate": "Mon, 21 Dec 2026 07:54:53 +0200"
+  },
+  {
     "date": "2026-12-20",
     "file": "dyrenytt-2026-12-20.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-20.mp3",
@@ -288,15 +298,5 @@
     "duration": 452,
     "size": 7227393,
     "pubdate": "Sun, 22 Nov 2026 09:05:23 +0200"
-  },
-  {
-    "date": "2026-11-21",
-    "file": "dyrenytt-2026-11-21.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-21.mp3",
-    "title": "Dyrenytt – lørdag 21. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Storbritannia og EU inngår største avtale siden Brexit; Black Week: De 20 beste kjøpene den 21. november; – Ingenting kunne ha reddet henne; Nina (36) sa opp den trygge jobben og satset sparepengene: – Gått fra 100 til 300 prosent jobb",
-    "duration": 495,
-    "size": 7917825,
-    "pubdate": "Sat, 21 Nov 2026 09:24:55 +0200"
   }
 ]
