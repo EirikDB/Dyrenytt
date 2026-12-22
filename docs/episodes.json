@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-22",
+    "file": "dyrenytt-2026-12-22.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-22.mp3",
+    "title": "Dyrenytt – tirsdag 22. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: EU strikes SFDR deal, SEC proposes CAT overhaul: Global Regulatory Brief, December 2026; Could your pets’ food be doing more harm than good?; Cat food and face masks: Novo says sellers disguised semaglutide copies shipped to US; ‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+    "duration": 322,
+    "size": 5158785,
+    "pubdate": "Tue, 22 Dec 2026 08:51:27 +0200"
+  },
+  {
     "date": "2026-12-21",
     "file": "dyrenytt-2026-12-21.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-21.mp3",
@@ -288,15 +298,5 @@
     "duration": 423,
     "size": 6761600,
     "pubdate": "Mon, 23 Nov 2026 09:53:02 +0200"
-  },
-  {
-    "date": "2026-11-22",
-    "file": "dyrenytt-2026-11-22.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-22.mp3",
-    "title": "Dyrenytt – søndag 22. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Britisk by stemte for å forlate Storbritannia; Så en idé på TikTok – nå har Ruben (30) startet for seg selv; Ensomhet: Forskere ser sammenheng med både psykisk og fysisk sykdom; Hverdagen var allerede snudd på hodet – så fikk Ada (7) nok et tilbakefall. Da skrev mamma én melding på Facebook",
-    "duration": 452,
-    "size": 7227393,
-    "pubdate": "Sun, 22 Nov 2026 09:05:23 +0200"
   }
 ]

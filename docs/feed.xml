@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – tirsdag 22. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: EU strikes SFDR deal, SEC proposes CAT overhaul: Global Regulatory Brief, December 2026; Could your pets’ food be doing more harm than good?; Cat food and face masks: Novo says sellers disguised semaglutide copies shipped to US; ‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: EU strikes SFDR deal, SEC proposes CAT overhaul: Global Regulatory Brief, December 2026; Could your pets’ food be doing more harm than good?; Cat food and face masks: Novo says sellers disguised semaglutide copies shipped to US; ‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-22.mp3" length="5158785" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-22.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 08:51:27 +0200</pubDate>
+      <itunes:duration>5:22</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – mandag 21. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Briefing: Family law and what happens when pets get caught in relationship breakdown</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Briefing: Family law and what happens when pets get caught in relationship breakdown</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-23.mp3</guid>
       <pubDate>Mon, 23 Nov 2026 09:53:02 +0200</pubDate>
       <itunes:duration>7:03</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – søndag 22. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Britisk by stemte for å forlate Storbritannia; Så en idé på TikTok – nå har Ruben (30) startet for seg selv; Ensomhet: Forskere ser sammenheng med både psykisk og fysisk sykdom; Hverdagen var allerede snudd på hodet – så fikk Ada (7) nok et tilbakefall. Da skrev mamma én melding på Facebook</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Britisk by stemte for å forlate Storbritannia; Så en idé på TikTok – nå har Ruben (30) startet for seg selv; Ensomhet: Forskere ser sammenheng med både psykisk og fysisk sykdom; Hverdagen var allerede snudd på hodet – så fikk Ada (7) nok et tilbakefall. Da skrev mamma én melding på Facebook</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-22.mp3" length="7227393" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-22.mp3</guid>
-      <pubDate>Sun, 22 Nov 2026 09:05:23 +0200</pubDate>
-      <itunes:duration>7:32</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
