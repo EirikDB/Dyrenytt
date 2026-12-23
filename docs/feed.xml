@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – onsdag 23. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out; £1.3m fraudulent dog breeder should be in prison, says charity; Congress Passes Farm Bill with Wins—and Losses—for Animals; MERCOSUR Overhauls Food-Contact Recycled PET Rules, Easing Path for Chemical Recycling</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out; £1.3m fraudulent dog breeder should be in prison, says charity; Congress Passes Farm Bill with Wins—and Losses—for Animals; MERCOSUR Overhauls Food-Contact Recycled PET Rules, Easing Path for Chemical Recycling</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-23.mp3" length="4490624" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 08:16:13 +0200</pubDate>
+      <itunes:duration>4:41</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – tirsdag 22. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: EU strikes SFDR deal, SEC proposes CAT overhaul: Global Regulatory Brief, December 2026; Could your pets’ food be doing more harm than good?; Cat food and face masks: Novo says sellers disguised semaglutide copies shipped to US; ‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: EU strikes SFDR deal, SEC proposes CAT overhaul: Global Regulatory Brief, December 2026; Could your pets’ food be doing more harm than good?; Cat food and face masks: Novo says sellers disguised semaglutide copies shipped to US; ‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-24.mp3</guid>
       <pubDate>Tue, 24 Nov 2026 12:05:34 +0200</pubDate>
       <itunes:duration>6:22</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – mandag 23. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Unngå potetrøbbel; Lær deg språket NÅ!; Fredet knølhval døde i Røkke-tråler; Jovial juleglam</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Unngå potetrøbbel; Lær deg språket NÅ!; Fredet knølhval døde i Røkke-tråler; Jovial juleglam</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-23.mp3" length="6761600" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-23.mp3</guid>
-      <pubDate>Mon, 23 Nov 2026 09:53:02 +0200</pubDate>
-      <itunes:duration>7:03</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

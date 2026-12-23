@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-23",
+    "file": "dyrenytt-2026-12-23.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-23.mp3",
+    "title": "Dyrenytt – onsdag 23. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out; £1.3m fraudulent dog breeder should be in prison, says charity; Congress Passes Farm Bill with Wins—and Losses—for Animals; MERCOSUR Overhauls Food-Contact Recycled PET Rules, Easing Path for Chemical Recycling",
+    "duration": 281,
+    "size": 4490624,
+    "pubdate": "Wed, 23 Dec 2026 08:16:13 +0200"
+  },
+  {
     "date": "2026-12-22",
     "file": "dyrenytt-2026-12-22.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-22.mp3",
@@ -288,15 +298,5 @@
     "duration": 382,
     "size": 6119553,
     "pubdate": "Tue, 24 Nov 2026 12:05:34 +0200"
-  },
-  {
-    "date": "2026-11-23",
-    "file": "dyrenytt-2026-11-23.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-23.mp3",
-    "title": "Dyrenytt – mandag 23. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Unngå potetrøbbel; Lær deg språket NÅ!; Fredet knølhval døde i Røkke-tråler; Jovial juleglam",
-    "duration": 423,
-    "size": 6761600,
-    "pubdate": "Mon, 23 Nov 2026 09:53:02 +0200"
   }
 ]
