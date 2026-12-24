@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-24",
+    "file": "dyrenytt-2026-12-24.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-24.mp3",
+    "title": "Dyrenytt – torsdag 24. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Travelling with pets this festive season? Here’s what you need to know about the EU rules; Stone vets must publish treatment prices as new rules come into force; Pet care is set for a bigger 2027. Here’s why founders are choosing to promise less",
+    "duration": 328,
+    "size": 5250945,
+    "pubdate": "Thu, 24 Dec 2026 08:24:09 +0200"
+  },
+  {
     "date": "2026-12-23",
     "file": "dyrenytt-2026-12-23.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-23.mp3",
@@ -288,15 +298,5 @@
     "duration": 437,
     "size": 6987392,
     "pubdate": "Wed, 25 Nov 2026 10:51:09 +0200"
-  },
-  {
-    "date": "2026-11-24",
-    "file": "dyrenytt-2026-11-24.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-24.mp3",
-    "title": "Dyrenytt – tirsdag 24. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Garmin lar hunden din oppnå merker og oppnå prestasjoner under treningsøktene dine; Puuilo åpner første butikk i Sverige i dag – starter i Örebro med svensk e-handel; Meister Margarita; Er man underlagt kvinnen i GTA 6?",
-    "duration": 382,
-    "size": 6119553,
-    "pubdate": "Tue, 24 Nov 2026 12:05:34 +0200"
   }
 ]
