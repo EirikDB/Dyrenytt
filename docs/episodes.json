@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-25",
+    "file": "dyrenytt-2026-12-25.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-25.mp3",
+    "title": "Dyrenytt – fredag 25. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Volunteer urges mass EU complaint over Cyprus dog welfare",
+    "duration": 331,
+    "size": 5303936,
+    "pubdate": "Fri, 25 Dec 2026 08:26:58 +0200"
+  },
+  {
     "date": "2026-12-24",
     "file": "dyrenytt-2026-12-24.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-24.mp3",
@@ -288,15 +298,5 @@
     "duration": 467,
     "size": 7476993,
     "pubdate": "Thu, 26 Nov 2026 10:39:31 +0200"
-  },
-  {
-    "date": "2026-11-25",
-    "file": "dyrenytt-2026-11-25.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-25.mp3",
-    "title": "Dyrenytt – onsdag 25. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Særlig én tjeneste «sluker» energi; I en sofa fra IKEA; Rådyr påkjørt i boligfelt; Se opp for månen! Send oss dine bilder",
-    "duration": 437,
-    "size": 6987392,
-    "pubdate": "Wed, 25 Nov 2026 10:51:09 +0200"
   }
 ]

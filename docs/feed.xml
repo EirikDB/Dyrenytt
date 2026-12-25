@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – fredag 25. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Volunteer urges mass EU complaint over Cyprus dog welfare</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Volunteer urges mass EU complaint over Cyprus dog welfare</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-25.mp3" length="5303936" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-25.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 08:26:58 +0200</pubDate>
+      <itunes:duration>5:31</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – torsdag 24. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Travelling with pets this festive season? Here’s what you need to know about the EU rules; Stone vets must publish treatment prices as new rules come into force; Pet care is set for a bigger 2027. Here’s why founders are choosing to promise less</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Travelling with pets this festive season? Here’s what you need to know about the EU rules; Stone vets must publish treatment prices as new rules come into force; Pet care is set for a bigger 2027. Here’s why founders are choosing to promise less</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-26.mp3</guid>
       <pubDate>Thu, 26 Nov 2026 10:39:31 +0200</pubDate>
       <itunes:duration>7:47</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – onsdag 25. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Særlig én tjeneste «sluker» energi; I en sofa fra IKEA; Rådyr påkjørt i boligfelt; Se opp for månen! Send oss dine bilder</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Særlig én tjeneste «sluker» energi; I en sofa fra IKEA; Rådyr påkjørt i boligfelt; Se opp for månen! Send oss dine bilder</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-25.mp3" length="6987392" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-25.mp3</guid>
-      <pubDate>Wed, 25 Nov 2026 10:51:09 +0200</pubDate>
-      <itunes:duration>7:17</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
