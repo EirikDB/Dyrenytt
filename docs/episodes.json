@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-26",
+    "file": "dyrenytt-2026-12-26.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-26.mp3",
+    "title": "Dyrenytt – lørdag 26. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: New EU-UK agreement – what does it mean for you?; Pet passports to return for UK–EU travel from March 2028; Flying with your pet this holiday season? Experts say think twice",
+    "duration": 320,
+    "size": 5126529,
+    "pubdate": "Sat, 26 Dec 2026 08:14:32 +0200"
+  },
+  {
     "date": "2026-12-25",
     "file": "dyrenytt-2026-12-25.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-25.mp3",
@@ -288,15 +298,5 @@
     "duration": 422,
     "size": 6758912,
     "pubdate": "Fri, 27 Nov 2026 10:47:47 +0200"
-  },
-  {
-    "date": "2026-11-26",
-    "file": "dyrenytt-2026-11-26.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-26.mp3",
-    "title": "Dyrenytt – torsdag 26. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Hvorfor er bruk av narkotikahunder så problematisk?; En til sykehus etter brann i lavblokk i Bergen; Hvor mange ganger har du lest et innlegg om at flyktninger kommer til å ødelegge alt?; Flere hunder rammet av alvorlig sykdom",
-    "duration": 467,
-    "size": 7476993,
-    "pubdate": "Thu, 26 Nov 2026 10:39:31 +0200"
   }
 ]

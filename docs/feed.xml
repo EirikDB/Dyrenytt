@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – lørdag 26. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: New EU-UK agreement – what does it mean for you?; Pet passports to return for UK–EU travel from March 2028; Flying with your pet this holiday season? Experts say think twice</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: New EU-UK agreement – what does it mean for you?; Pet passports to return for UK–EU travel from March 2028; Flying with your pet this holiday season? Experts say think twice</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-26.mp3" length="5126529" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-26.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 08:14:32 +0200</pubDate>
+      <itunes:duration>5:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – fredag 25. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Volunteer urges mass EU complaint over Cyprus dog welfare</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Volunteer urges mass EU complaint over Cyprus dog welfare</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-27.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 10:47:47 +0200</pubDate>
       <itunes:duration>7:02</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – torsdag 26. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Hvorfor er bruk av narkotikahunder så problematisk?; En til sykehus etter brann i lavblokk i Bergen; Hvor mange ganger har du lest et innlegg om at flyktninger kommer til å ødelegge alt?; Flere hunder rammet av alvorlig sykdom</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Hvorfor er bruk av narkotikahunder så problematisk?; En til sykehus etter brann i lavblokk i Bergen; Hvor mange ganger har du lest et innlegg om at flyktninger kommer til å ødelegge alt?; Flere hunder rammet av alvorlig sykdom</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-26.mp3" length="7476993" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 10:39:31 +0200</pubDate>
-      <itunes:duration>7:47</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
