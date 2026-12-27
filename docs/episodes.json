@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-27",
+    "file": "dyrenytt-2026-12-27.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-27.mp3",
+    "title": "Dyrenytt – søndag 27. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Nye EU-regler gir meldeplikt for dem som gir bort kattunger på nett; EU vil ha kontroll på alle private hunder og katter; MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027; Unge kattar og hundar er mest utsette i jula",
+    "duration": 427,
+    "size": 6837249,
+    "pubdate": "Sun, 27 Dec 2026 08:00:04 +0200"
+  },
+  {
     "date": "2026-12-26",
     "file": "dyrenytt-2026-12-26.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-26.mp3",
@@ -288,15 +298,5 @@
     "duration": 376,
     "size": 6010113,
     "pubdate": "Sat, 28 Nov 2026 10:03:45 +0200"
-  },
-  {
-    "date": "2026-11-27",
-    "file": "dyrenytt-2026-11-27.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-27.mp3",
-    "title": "Dyrenytt – fredag 27. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Ylva rotet seg bort - en mikrochip førte henne hjem; Pågrep mann for biltyveri; Lekkert illustrert slottshistorie; Fant forlatt katt i elleve minus: – Jeg er fortsatt veldig lei meg",
-    "duration": 422,
-    "size": 6758912,
-    "pubdate": "Fri, 27 Nov 2026 10:47:47 +0200"
   }
 ]
