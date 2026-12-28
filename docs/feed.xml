@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – mandag 28. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: Naturewatch unites Parliamentarians and vets at Westminster in fight to end 'big business' puppy farming; Dyr, Dyrlege | Veterinærens jule- og nyttårsråd: Slik unngår du akutt-turer til dyrlegen i høytiden; (+) Larissa satt seg et ambisiøst mål: – Det var en stor seier; How new EU banking rules could affect Britons and Americans in France</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Naturewatch unites Parliamentarians and vets at Westminster in fight to end 'big business' puppy farming; Dyr, Dyrlege | Veterinærens jule- og nyttårsråd: Slik unngår du akutt-turer til dyrlegen i høytiden; (+) Larissa satt seg et ambisiøst mål: – Det var en stor seier; How new EU banking rules could affect Britons and Americans in France</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-28.mp3" length="6221696" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 08:57:17 +0200</pubDate>
+      <itunes:duration>6:29</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – søndag 27. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Nye EU-regler gir meldeplikt for dem som gir bort kattunger på nett; EU vil ha kontroll på alle private hunder og katter; MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027; Unge kattar og hundar er mest utsette i jula</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Nye EU-regler gir meldeplikt for dem som gir bort kattunger på nett; EU vil ha kontroll på alle private hunder og katter; MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027; Unge kattar og hundar er mest utsette i jula</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-29.mp3</guid>
       <pubDate>Sun, 29 Nov 2026 09:42:10 +0200</pubDate>
       <itunes:duration>6:43</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – lørdag 28. november</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Canton of Bern: wolf registered as a dog and kept privately, customs investigates; Is It Wrong to Own a Flat-Faced Dog?; Beijing lawmakers pass new regulation on dog management</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Canton of Bern: wolf registered as a dog and kept privately, customs investigates; Is It Wrong to Own a Flat-Faced Dog?; Beijing lawmakers pass new regulation on dog management</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-28.mp3" length="6010113" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-28.mp3</guid>
-      <pubDate>Sat, 28 Nov 2026 10:03:45 +0200</pubDate>
-      <itunes:duration>6:16</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

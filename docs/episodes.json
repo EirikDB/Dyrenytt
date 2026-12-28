@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-28",
+    "file": "dyrenytt-2026-12-28.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-28.mp3",
+    "title": "Dyrenytt – mandag 28. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Naturewatch unites Parliamentarians and vets at Westminster in fight to end 'big business' puppy farming; Dyr, Dyrlege | Veterinærens jule- og nyttårsråd: Slik unngår du akutt-turer til dyrlegen i høytiden; (+) Larissa satt seg et ambisiøst mål: – Det var en stor seier; How new EU banking rules could affect Britons and Americans in France",
+    "duration": 389,
+    "size": 6221696,
+    "pubdate": "Mon, 28 Dec 2026 08:57:17 +0200"
+  },
+  {
     "date": "2026-12-27",
     "file": "dyrenytt-2026-12-27.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-27.mp3",
@@ -288,15 +298,5 @@
     "duration": 403,
     "size": 6455937,
     "pubdate": "Sun, 29 Nov 2026 09:42:10 +0200"
-  },
-  {
-    "date": "2026-11-28",
-    "file": "dyrenytt-2026-11-28.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-28.mp3",
-    "title": "Dyrenytt – lørdag 28. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Canton of Bern: wolf registered as a dog and kept privately, customs investigates; Is It Wrong to Own a Flat-Faced Dog?; Beijing lawmakers pass new regulation on dog management",
-    "duration": 376,
-    "size": 6010113,
-    "pubdate": "Sat, 28 Nov 2026 10:03:45 +0200"
   }
 ]
