@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-30",
+    "file": "dyrenytt-2026-12-30.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-30.mp3",
+    "title": "Dyrenytt – onsdag 30. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Med hund eller katt fra utlandet til Norge etter jul: dette må du ha, og når hunden skal ha ormekur; – Hvor stor ishall får man egentlig for 0 kroner?; Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Fortviler over ny dyrlegevakt-tjeneste",
+    "duration": 538,
+    "size": 8606336,
+    "pubdate": "Wed, 30 Dec 2026 08:50:41 +0200"
+  },
+  {
     "date": "2026-12-29",
     "file": "dyrenytt-2026-12-29.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-29.mp3",
@@ -288,15 +298,5 @@
     "duration": 295,
     "size": 4729088,
     "pubdate": "Tue, 01 Dec 2026 18:16:13 +0200"
-  },
-  {
-    "date": "2026-11-30",
-    "file": "dyrenytt-2026-11-30.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-11-30.mp3",
-    "title": "Dyrenytt – mandag 30. november",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Why Uk-eu Trade Talks Could Strip Pain Relief From Hurting P",
-    "duration": 378,
-    "size": 6046976,
-    "pubdate": "Mon, 30 Nov 2026 10:42:19 +0200"
   }
 ]
