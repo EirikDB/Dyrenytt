@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – torsdag 31. desember</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Dyrlegen anbefaler: Reis aldri fra et kjæledyr på nyttårsaften; Selger fyrverkeri, men har hund og katt selv: – Må være forberedt; Sør-Varanger, Dyr | Veddemålet som ga Maja (38) drømmelivet i nord</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Dyrlegen anbefaler: Reis aldri fra et kjæledyr på nyttårsaften; Selger fyrverkeri, men har hund og katt selv: – Må være forberedt; Sør-Varanger, Dyr | Veddemålet som ga Maja (38) drømmelivet i nord</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-31.mp3" length="5228289" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-31.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 08:50:37 +0200</pubDate>
+      <itunes:duration>5:27</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – onsdag 30. desember</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Med hund eller katt fra utlandet til Norge etter jul: dette må du ha, og når hunden skal ha ormekur; – Hvor stor ishall får man egentlig for 0 kroner?; Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Fortviler over ny dyrlegevakt-tjeneste</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Med hund eller katt fra utlandet til Norge etter jul: dette må du ha, og når hunden skal ha ormekur; – Hvor stor ishall får man egentlig for 0 kroner?; Congress approves Animal Welfare Law, spelling out pet owners’ legal responsibilities; Fortviler over ny dyrlegevakt-tjeneste</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-02.mp3</guid>
       <pubDate>Wed, 02 Dec 2026 23:43:29 +0200</pubDate>
       <itunes:duration>5:48</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – tirsdag 1. desember</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined</description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined</itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3" length="4729088" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 18:16:13 +0200</pubDate>
-      <itunes:duration>4:55</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

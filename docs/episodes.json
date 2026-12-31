@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-31",
+    "file": "dyrenytt-2026-12-31.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-31.mp3",
+    "title": "Dyrenytt – torsdag 31. desember",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Dyrlegen anbefaler: Reis aldri fra et kjæledyr på nyttårsaften; Selger fyrverkeri, men har hund og katt selv: – Må være forberedt; Sør-Varanger, Dyr | Veddemålet som ga Maja (38) drømmelivet i nord",
+    "duration": 327,
+    "size": 5228289,
+    "pubdate": "Thu, 31 Dec 2026 08:50:37 +0200"
+  },
+  {
     "date": "2026-12-30",
     "file": "dyrenytt-2026-12-30.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-30.mp3",
@@ -288,15 +298,5 @@
     "duration": 348,
     "size": 5569279,
     "pubdate": "Wed, 02 Dec 2026 23:43:29 +0200"
-  },
-  {
-    "date": "2026-12-01",
-    "file": "dyrenytt-2026-12-01.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-01.mp3",
-    "title": "Dyrenytt – tirsdag 1. desember",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Hund meldt savnet; Nytt tilfelle av dødelig hundevirus; What Labour’s plot to rejoin the EU will cost you; Torridge issues warning to unlicensed pet breeders after two fined",
-    "duration": 295,
-    "size": 4729088,
-    "pubdate": "Tue, 01 Dec 2026 18:16:13 +0200"
   }
 ]
