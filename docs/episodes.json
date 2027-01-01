@@ -1,5 +1,15 @@
 [
   {
+    "date": "2027-01-01",
+    "file": "dyrenytt-2027-01-01.mp3",
+    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2027-01-01.mp3",
+    "title": "Dyrenytt – fredag 1. januar",
+    "desc": "Dagens dyrehelse- og kjæledyrnyheter: Møtte savnet hund: – Lot seg ikke lokke; New animal shelter rules threaten Estonia's pet foster care system",
+    "duration": 309,
+    "size": 4937475,
+    "pubdate": "Fri, 01 Jan 2027 09:15:23 +0200"
+  },
+  {
     "date": "2026-12-31",
     "file": "dyrenytt-2026-12-31.mp3",
     "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-31.mp3",
@@ -288,15 +298,5 @@
     "duration": 143,
     "size": 2287232,
     "pubdate": "Thu, 03 Dec 2026 03:05:25 +0200"
-  },
-  {
-    "date": "2026-12-02",
-    "file": "dyrenytt-2026-12-02.mp3",
-    "url": "https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-02.mp3",
-    "title": "Dyrenytt – onsdag 2. desember",
-    "desc": "Dagens dyrehelse- og kjæledyrnyheter: When will the UK-EU pet travel changes come into force?; Muir calls for views on recommendations for significant dog breeding reform; Nottingham Council Investigates Kitty Cafe Over Cat Welfare; Proposed UK PET, rPET safeguard measures await government approval",
-    "duration": 348,
-    "size": 5569279,
-    "pubdate": "Wed, 02 Dec 2026 23:43:29 +0200"
   }
 ]
