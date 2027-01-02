@@ -16,6 +16,16 @@
     <itunes:explicit>no</itunes:explicit>
     <image><url>https://eirikdb.github.io/Dyrenytt/cover.png</url><title>Dyrenytt</title><link>https://eirikdb.github.io/Dyrenytt</link></image>
     <item>
+      <title>Dyrenytt – lørdag 2. januar</title>
+      <description>Dagens dyrehelse- og kjæledyrnyheter: EU adopts landmark rules to curb illegal pet trade, irresponsible breeding; Ontario bans three medically unnecessary procedures on cats and dogs; US announces requirements for foreigners bringing pets into the US</description>
+      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: EU adopts landmark rules to curb illegal pet trade, irresponsible breeding; Ontario bans three medically unnecessary procedures on cats and dogs; US announces requirements for foreigners bringing pets into the US</itunes:summary>
+      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2027-01-02.mp3" length="3715782" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 08:46:30 +0200</pubDate>
+      <itunes:duration>3:52</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Dyrenytt – fredag 1. januar</title>
       <description>Dagens dyrehelse- og kjæledyrnyheter: Møtte savnet hund: – Lot seg ikke lokke; New animal shelter rules threaten Estonia's pet foster care system</description>
       <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: Møtte savnet hund: – Lot seg ikke lokke; New animal shelter rules threaten Estonia's pet foster care system</itunes:summary>
@@ -303,16 +313,6 @@
       <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 03:13:40 +0200</pubDate>
       <itunes:duration>4:50</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Dyrenytt – torsdag 3. desember</title>
-      <description>Dagens dyrehelse- og kjæledyrnyheter: </description>
-      <itunes:summary>Dagens dyrehelse- og kjæledyrnyheter: </itunes:summary>
-      <enclosure url="https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-03.mp3" length="2287232" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://github.com/EirikDB/Dyrenytt/releases/download/episodes/dyrenytt-2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 03:05:25 +0200</pubDate>
-      <itunes:duration>2:23</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
